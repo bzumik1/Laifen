@@ -24,12 +24,12 @@
   "documentation": "https://github.com/bzumik1/Laifen",
   "integration_type": "device",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/bzumik1/laifen-ble/issues",
+  "issue_tracker": "https://github.com/bzumik1/Laifen/issues",
   "loggers": [
     "laifen_ble"
   ],
   "requirements": [
     "laifen-ble==0.4.1"
   ],
-  "version": "0.4.12"
+  "version": "0.5.0"
 }
