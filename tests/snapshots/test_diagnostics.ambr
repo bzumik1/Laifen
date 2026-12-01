@@ -1,0 +1,58 @@
+# serializer version: 1
+# name: test_diagnostics[last_session0]
+  dict({
+    'connected': True,
+    'entry_data': dict({
+      'address': '**REDACTED**',
+    }),
+    'firmware_version': 'V2.0.93.XXX.T01.B00.Y44.303',
+    'firmware_version_raw': '02000903585858540001420000590404030003',
+    'last_session': dict({
+      'duration': 124,
+      'started_at': '2026-11-26T07:30:00+00:00',
+    }),
+    'state': dict({
+      'airplane_mode': False,
+      'battery_level': 93,
+      'brushing_time': 120,
+      'high_frequency': True,
+      'mode': 'MODE_2',
+      'mode_settings': dict({
+        'HIGH_FREQUENCY': dict({
+          'range': 1,
+          'speed': 1,
+          'strength': 20,
+        }),
+        'MODE_1': dict({
+          'range': 10,
+          'speed': 7,
+          'strength': 1,
+        }),
+        'MODE_2': dict({
+          'range': 5,
+          'speed': 3,
+          'strength': 8,
+        }),
+        'MODE_3': dict({
+          'range': 10,
+          'speed': 10,
+          'strength': 4,
+        }),
+      }),
+      'reminder_30s': False,
+      'running': False,
+    }),
+  })
+# ---
+# name: test_diagnostics_asleep
+  dict({
+    'connected': False,
+    'entry_data': dict({
+      'address': '**REDACTED**',
+    }),
+    'firmware_version': None,
+    'firmware_version_raw': None,
+    'last_session': None,
+    'state': None,
+  })
+# ---
